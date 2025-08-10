@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ben 10 — Web Prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="ui">
+    <h1>Ben 10 — Web Prototype</h1>
+    <div id="omnitrix" class="panel">
+      <div id="alienButtons"></div>
+      <div id="current">Current: <span id="currentAlien">Heatblast</span></div>
+      <div id="message">Defeat Albedo to unlock aliens. Controls: WASD, Space, J</div>
+    </div>
+    <div id="hud" class="panel">
+      <div>Albedo HP</div>
+      <div id="hpBar" class="bar"><div id="hpFill"></div></div>
+    </div>
+  </div>
+  <div id="container"></div>
+  <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+  <script src="https://unpkg.com/three@0.158.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
